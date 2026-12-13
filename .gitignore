@@ -1,0 +1,7 @@
+*.csv
+*.zip
+model/
+bert_out/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
